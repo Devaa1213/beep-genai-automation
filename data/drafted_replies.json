@@ -1,0 +1,12 @@
+{
+ "M018": "Sorry for the trouble. If money was debited despite the payment failure, it is automatically reversed within 5-7 working days. Please share your UPI transaction ID so we can check it. We cannot promise an instant refund.",
+ "M114": "Sorry the course was not useful. A full refund applies only if you bought it within the last 7 days and watched under 30% of the course. Please share your purchase date and approximate percentage watched. Otherwise, we can offer a course switch.",
+ "M005": "Badhai ho! Final test pass karne ke 24 ghante ke andar certificate issue ho jata hai. Agar 24 ghante se zyada ho gaye hain, toh apna registered email bata dijiye, hum check karenge. Naam sudhar chahiye toh usme 48 ghante lagte hain.",
+ "M006": "Takleef ke liye sorry. Please apna registered phone number ya email bata dijiye, taaki hum aapka OTP issue check kar sakein. Tab tak ek baar network aur number sahi hai ya nahi, confirm kar lijiye.",
+ "M089": "Sorry about that. Please share your registered email and payment confirmation (UPI transaction ID or receipt) so we can check why module 3 is still locked on your account.",
+ "M024": "Data Analytics Pro ka price Rs 1,499 hai. Abhi EMI option available nahi hai, aur koi discount code bhi nahi chal raha. Regular courses Rs 249 ke hain.",
+ "M002": "We cannot promise a job or placement. Our courses provide skills, practice and a certificate, which you can build on yourself. Happy to help with any question about course content.",
+ "M004": "Aapko unsubscribe kar diya gaya hai.",
+ "M080": "Sorry, yeh dikkat hui. Agar UPI se paisa kat gaya hai, toh 5-7 working days me automatic reversal ho jata hai. Please apna UPI transaction ID bhejiye, hum check karenge. Instant refund ka promise hum nahi kar sakte.",
+ "M012": "Refund ke liye course 7 din ke andar liya hona chahiye aur 30% se kam dekha hona chahiye. Aapne 3 din pehle liya hai, toh please batayein ki course kitna percent dekha hai. Uske baad hi eligibility bata payenge. Warna course switch ka option hai."
+}

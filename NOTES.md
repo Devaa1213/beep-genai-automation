@@ -1,0 +1,9 @@
+- Broke: first reviewer pass (keyword rules) put 5 "after certificate will companies call me" messages under certificate_not_received (keyword error).
+- Changed: adjudicated those 5 to job_guarantee_question (pass-1 label kept; reviewer logic was wrong); validator's Hinglish detector was also too narrow and was extended.
+- Discarded: single-pass keyword classification; assuming a live API run (no API key in this environment).
+- Labels and the 10 replies were produced by Claude in a chat session, not by a script calling an API.
+- Added `src/llm.py`: free/cheap OpenAI-compatible providers via env vars; tested only with an in-process mock, never a real provider.
+- Cost is an ESTIMATE (chars/3.5 tokens, claude-haiku-5-5 list price); no measured usage.
+- No human labelling: "agreement" is LLM vs rule-based reviewer, not accuracy.
+- Input has only ~40 distinct wordings repeated with filler; real traffic will be harder.
+- Output is CSV/XLSX only: no Google Sheets integration, nothing deployed.

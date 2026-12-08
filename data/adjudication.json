@@ -1,0 +1,22 @@
+{
+ "M022": {
+  "final": "job_guarantee_question",
+  "reason": "Customer asks whether companies will contact/hire after the certificate: employment question, not a missing certificate. Pass-2 rule matched the word 'certificate' (keyword error). Adjudicated by Claude, not a human."
+ },
+ "M050": {
+  "final": "job_guarantee_question",
+  "reason": "Customer asks whether companies will contact/hire after the certificate: employment question, not a missing certificate. Pass-2 rule matched the word 'certificate' (keyword error). Adjudicated by Claude, not a human."
+ },
+ "M115": {
+  "final": "job_guarantee_question",
+  "reason": "Customer asks whether companies will contact/hire after the certificate: employment question, not a missing certificate. Pass-2 rule matched the word 'certificate' (keyword error). Adjudicated by Claude, not a human."
+ },
+ "M123": {
+  "final": "job_guarantee_question",
+  "reason": "Customer asks whether companies will contact/hire after the certificate: employment question, not a missing certificate. Pass-2 rule matched the word 'certificate' (keyword error). Adjudicated by Claude, not a human."
+ },
+ "M200": {
+  "final": "job_guarantee_question",
+  "reason": "Customer asks whether companies will contact/hire after the certificate: employment question, not a missing certificate. Pass-2 rule matched the word 'certificate' (keyword error). Adjudicated by Claude, not a human."
+ }
+}
